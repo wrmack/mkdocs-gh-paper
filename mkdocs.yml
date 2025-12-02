@@ -1,0 +1,89 @@
+site_name: Online voting
+nav: 
+  - Introduction: index.md
+  - Historical background:
+    - Voting: History/voting.md
+    - Voting in New Zealand: History/nz.md
+    - History of online voting overseas: History/online.md
+    - History of online voting in New Zealand: History/nz_online.md
+  - Current state of online voting:
+    - Internationally: State/international.md
+    - New Zealand: State/nz.md
+    - Research: State/research.md
+  - Benefits:
+    - Disabled voters: Benefits/disabled.md
+    - Overseas voters: Benefits/overseas.md
+    - Integrated services: Benefits/integration.md
+  - Security:
+    - More secure than postal voting: Security/more.md
+    - Less secure than postal voting: Security/less.md
+    - Booth voting: Security/booth.md    
+    - Parliamentary elections do it: Security/already.md
+    - Cloud first: Security/cloud.md
+    - Cryptography: Security/crypto.md 
+    - Other valuable online data: Security/other.md 
+    - Threat models: Security/threat.md
+  - Risks:
+    - Risks: Risks/risks.md
+  - Scenarios for the future:
+    - Overview: Scenarios/overview.md
+    - Scenario one: Scenarios/scenario1.md
+    - Scenario two: Scenarios/scenario2.md
+    - Scenario three: Scenarios/scenario3.md
+  - Online voting applications:
+    - Overview: Applications/overview.md
+  
+theme:
+  name: material
+  palette: 
+    
+    # Palette toggle for light mode
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7 
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+        
+  features:
+    - content.code.copy
+#    - navigation.sections 
+    - navigation.footer
+extra_css:
+  - stylesheets/extra.css
+markdown_extensions:
+  - toc:
+      title: 'On this page'
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - attr_list
+  - md_in_html
+  - admonition
+  - def_list
+  - footnotes
+  - tables
+plugins:
+  - search
+  # - print-site
+  # - to-pdf:
+  #     download_link: header
+  #     ordered_chapter_level: 2 # h1 and h2 headings are numbered 
+  #     custom_template_path: docs/templates/academic.css
+  #     #debug_html: true  # Prints the html that is passed to WeasyPrint
+  #     two_columns_level: 3 
+
+# to-pdf plugin: https://github.com/domWalters/mkdocs-to-pdf; it sends html and css to WeasyPrint to generate PDFs.
+# To see what to-pdf sends to WeasyPrint, enable debug_html in mkdocs.yml.  
+# Copy and paste the output into an .html file and open in a browser to see the styles applied.
+# to-pdf: style overrides are in templates/styles.scss
