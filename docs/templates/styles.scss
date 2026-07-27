@@ -130,6 +130,10 @@ section.nonum header:before { content: none }
   margin: 0.3em 0 0 1.3em; padding: 0; text-indent: 0;
 }
 
+.md-typeset hr {
+  border-bottom: .05rem solid var(--md-default-fg-color--light);
+}
+
 /* page floats */
 
 .column-top { float: column top; margin-bottom: 2em }

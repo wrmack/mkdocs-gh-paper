@@ -1,0 +1,9 @@
+# Other uses of the internet for highly valuable data
+
+Electoral Commission already allows overseas voters to upload ....
+
+Online voting has been in place in Canada ...
+
+Cloud first strategy ...
+
+Some people note that banking transactions have been online for some time. These are not relevant to online voting. Banking fraud happens. Banks allow for fraud and insure for it. Fraud can be addressed through a customer contacting the bank and discussing their transactions. This cannot happen with online voting because an essential ingredient is the secrecy of the vote.

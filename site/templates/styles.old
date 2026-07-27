@@ -1,0 +1,78 @@
+// Styles for the to-pdf plugin
+
+// To see what to-pdf sends to WeasyPrint, enable debug_html in mkdocs.yml.  
+// Copy and paste the output into an .html file and open in a browser to see the styles applied.
+
+// Cancel setting in venv/lib/python3.13/site-packages/mkdocs_to_pdf/styles/_paging.scss
+article,
+section + section {
+  break-before: avoid;
+  break-after: avoid;
+}
+
+// Force new page before each h1 heading
+h1 {
+  break-before: always;
+}
+
+// Styles in venv/lib/python3.13/site-packages/mkdocs_to_pdf/styles/_heading.scss
+article {
+
+  h2 {
+    font-family: roboto;
+    font-weight:bold;
+  }
+
+  // h3 {
+  //   border-bottom: 0.5px solid #eee;
+  //   border: 2px solid #000;
+  //   margin-top: 0px;
+  //   padding-top: 0px;
+  // }
+}
+
+article h1 > .pdf-order,
+article h2 > .pdf-order,
+article h3 > .pdf-order {
+  padding-left: 0px; 
+}
+
+// section section {
+//   margin-top: 50px;
+//   padding-top: 0px;
+//   border: 1px solid #f00;
+// }
+
+// No top margin for h3 headings
+.md-typeset h3 {
+  margin-top: 0px;
+}
+
+// Paras not indented in two-column sections
+.md-typeset.two-columns > p {
+    margin-left: 0rem;
+}
+
+// section > p {
+//   margin-left: 0px;
+// }
+
+// Space below h2 headings
+.md-typeset h2 {
+  margin-bottom: 20px;
+}
+
+// First paragraph in each section is bold
+section p:first-of-type {
+  font-weight: 700;
+}
+
+section.two-columns {
+  columns: 2;
+  column-gap: 1cm;
+}
+//
+// h2 {
+//    display: inline-block;
+//    border-bottom: 1px solid rgb(162, 160, 160);
+//}

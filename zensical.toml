@@ -1,0 +1,72 @@
+[project]
+site_name = "Online voting"
+site_description = "Notes for a paper on online voting"
+
+nav = [
+  {"Introduction" = "index.md"},
+  {"Historical background" = [
+    {"Voting in New Zealand" = "History/nz.md"},
+    {"History of online voting overseas" = "History/online.md"},
+    {"History of online voting in New Zealand" = "History/nz_online.md"}
+    ]},
+  {"Current state of online voting" = [
+    {"Internationally" = "State/international.md"},
+    {"New Zealand" = "State/state_nz.md"},
+    {"Research" = "State/research.md"}
+    ]},
+  {"Benefits" = [
+    {"Disabled voters" = "Benefits/disabled.md"},
+    {"Overseas voters" = "Benefits/overseas.md"},
+    {"Integrated services" = "Benefits/integration.md"}
+    ]},
+  {"Disbenefits" = [
+    {"Compulsion" = "Disbenefits/compulsion.md"},
+  ]},
+  {"Security" = [
+    {"More secure than postal voting" = "Security/more.md"},
+    {"Less secure than postal voting" = "Security/less.md"},
+    {"Booth voting" = "Security/booth.md"},    
+    {"Parliamentary elections do it" = "Security/already.md"},
+    {"Cloud first" = "Security/cloud.md"},
+    {"Cryptography" = "Security/crypto.md"}, 
+    {"Other valuable online data" = "Security/other.md"}, 
+    {"Threat models" = "Security/threat.md"},
+  ] },
+  {Risks = [
+    {"Risks" = "Risks/risks.md"}
+  ]},
+  {"Scenarios for the future" = [
+    {"Overview" = "Scenarios/overview.md"},
+    {"Minimising risks" = "Scenarios/minimise.md"},
+    {"Scenario one" = "Scenarios/scenario1.md"},
+    {"Scenario two" = "Scenarios/scenario2.md"},
+    {"Scenario three" = "Scenarios/scenario3.md"}
+  ]},
+  {"Online voting applications" = [
+    {"Overview" = "Applications/app_overview.md"}
+  ]},
+  {"References" = "references.md"},
+  {"Glossary" = "glossary.md"}
+]
+
+[project.theme]
+variant = "modern"
+features = [
+  "navigation.path",
+  "navigation.footer",
+  "content.footnote.tooltips"
+]
+
+[[project.theme.palette]] 
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions.footnotes]
+[project.markdown_extensions.def_list]
+[project.markdown_extensions.pymdownx.fancylists]

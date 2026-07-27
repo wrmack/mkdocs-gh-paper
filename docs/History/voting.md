@@ -1,1 +1,0 @@
-# Voting - historical background
